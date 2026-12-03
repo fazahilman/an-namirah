@@ -39,7 +39,7 @@ delete data.website;
 const btn = form.querySelector("button[type=submit]");
 btn.disabled = true; btn.textContent = "Mengirim…";
 const waText = [
-"Assalamu'alaikum, saya ingin mendaftarkan calon santri An-Namirah (PSB Perdana 2027/2028).",
+"Assalamu'alaikum, saya ingin mendaftarkan calon santri An-Namirah (PSB Angkatan Kedua 2027/2028).",
 "",
 `Nama: ${data.nama}`,
 `Tempat/Tgl Lahir: ${data.tempat_lahir}, ${data.tanggal_lahir}`,
