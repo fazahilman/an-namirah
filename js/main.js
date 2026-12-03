@@ -1,6 +1,6 @@
 /* An-Namirah website — konfigurasi & interaksi */
 const CONFIG = {
-FORM_ENDPOINT: "",
+FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbx_koKOWxq6czj8IXf31XyMTr6g4J7MdYLNNv_-OLsc6nh1Q6yLhsp7KjG3lDnvf_7W/exec",
 WA_NUMBER: "6285862461369"
 };
 const burger = document.querySelector(".burger");
