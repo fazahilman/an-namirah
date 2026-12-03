@@ -5,3 +5,5 @@
 
 .brand img.logo-full{height:34px;width:auto;max-width:100%}
 @media(max-width:600px){.brand img.logo-full{height:25px}}
+
+.ph.fas{aspect-ratio:4/3;min-height:0}.fas-multi{aspect-ratio:4/3;display:grid;gap:.5rem}.fas-multi>div{min-height:0}.fas-multi .ph{min-height:0;height:100%;border-radius:14px}
