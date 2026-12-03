@@ -2,3 +2,6 @@
 .hero-media .ph{min-height:0;aspect-ratio:4/3;border-radius:28px 28px 120px 28px}
 .sec-head p{max-width:60ch;margin-top:.6rem}
 .multi .ph.wide{min-height:0;aspect-ratio:4/3}.multi .ph.thumb{min-height:0;aspect-ratio:1/1}
+
+.brand img.logo-full{height:34px;width:auto;max-width:100%}
+@media(max-width:600px){.brand img.logo-full{height:25px}}
