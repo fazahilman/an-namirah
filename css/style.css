@@ -20,3 +20,5 @@
 .tl-stats div{background:#fff;border-radius:18px;padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
 .tl-stats b{display:block;font-family:var(--serif);font-size:2.2rem;color:var(--plum);line-height:1}
 .tl-stats span{font-size:.85rem;color:var(--muted)}
+
+@media(max-width:760px){#majalah .wrap{grid-template-columns:1fr!important;text-align:center}#majalah figure{max-width:260px;margin:0 auto}#majalah .btns{justify-content:center}}
